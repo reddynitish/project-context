@@ -1,0 +1,6 @@
+﻿GIT=C:\Program Files\Git\cmd\git.exe
+GH_TOKEN_SET=False
+GITHUB_TOKEN_SET=False
+USER_NAME=Nitish Reddy M
+USER_EMAIL=reddynitishfps@gmail.com
+CRED_HELPER=
